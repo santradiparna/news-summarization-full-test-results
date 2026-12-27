@@ -1,0 +1,106 @@
+dataset,compared_with,metric,difference,low,high,verdict
+NewsSumm,SAGE-MDS RL (selector v1),rouge1_f1,0.1825,0.1757,0.1883,higher
+NewsSumm,SAGE-MDS RL (selector v1),rouge2_f1,0.107,0.1007,0.113,higher
+NewsSumm,SAGE-MDS RL (selector v1),rougeL_f1,0.1231,0.1167,0.1289,higher
+NewsSumm,SAGE-MDS RL (selector v1),bertscore_f1,0.0377,0.035,0.04,higher
+NewsSumm,SAGE-MDS RL (selector v1),reward,0.1204,0.1152,0.125,higher
+NewsSumm,BART,rouge1_f1,0.0373,0.0321,0.0424,higher
+NewsSumm,BART,rouge2_f1,0.0255,0.0198,0.0311,higher
+NewsSumm,BART,rougeL_f1,0.028,0.0225,0.0333,higher
+NewsSumm,BART,bertscore_f1,0.0069,0.0052,0.0087,higher
+NewsSumm,BART,reward,0.0295,0.0252,0.0337,higher
+NewsSumm,LED,rouge1_f1,0.0351,0.0293,0.0411,higher
+NewsSumm,LED,rouge2_f1,0.0337,0.0275,0.0397,higher
+NewsSumm,LED,rougeL_f1,0.0422,0.0364,0.0483,higher
+NewsSumm,LED,bertscore_f1,0.0231,0.0207,0.0255,higher
+NewsSumm,LED,reward,0.0344,0.0295,0.0394,higher
+NewsSumm,T5,rouge1_f1,0.1361,0.1288,0.1436,higher
+NewsSumm,T5,rouge2_f1,0.0769,0.0701,0.0837,higher
+NewsSumm,T5,rougeL_f1,0.092,0.0854,0.0988,higher
+NewsSumm,T5,bertscore_f1,0.0338,0.031,0.0365,higher
+NewsSumm,T5,reward,0.0988,0.0933,0.1046,higher
+NewsSumm,PEGASUS,rouge1_f1,0.1122,0.1065,0.1176,higher
+NewsSumm,PEGASUS,rouge2_f1,0.162,0.1551,0.1685,higher
+NewsSumm,PEGASUS,rougeL_f1,0.1546,0.1485,0.1604,higher
+NewsSumm,PEGASUS,bertscore_f1,0.0536,0.0515,0.0557,higher
+NewsSumm,PEGASUS,reward,0.0854,0.0804,0.0903,higher
+NewsSumm,PRIMERA,rouge1_f1,0.0837,0.0783,0.0895,higher
+NewsSumm,PRIMERA,rouge2_f1,0.1347,0.1281,0.1417,higher
+NewsSumm,PRIMERA,rougeL_f1,0.1325,0.1265,0.1384,higher
+NewsSumm,PRIMERA,bertscore_f1,0.0425,0.0404,0.0444,higher
+NewsSumm,PRIMERA,reward,0.0649,0.0602,0.07,higher
+NewsSumm,BigBird-Pegasus,rouge1_f1,0.288,0.2821,0.2936,higher
+NewsSumm,BigBird-Pegasus,rouge2_f1,0.2633,0.2565,0.2702,higher
+NewsSumm,BigBird-Pegasus,rougeL_f1,0.2308,0.2247,0.237,higher
+NewsSumm,BigBird-Pegasus,bertscore_f1,0.1633,0.1609,0.1658,higher
+NewsSumm,BigBird-Pegasus,reward,0.2041,0.199,0.2094,higher
+CNN/DailyMail,SAGE-MDS RL (selector v1),rouge1_f1,0.0009,-0.0013,0.0029,no clear difference
+CNN/DailyMail,SAGE-MDS RL (selector v1),rouge2_f1,-0.0033,-0.0051,-0.0016,lower
+CNN/DailyMail,SAGE-MDS RL (selector v1),rougeL_f1,-0.0089,-0.0108,-0.0072,lower
+CNN/DailyMail,SAGE-MDS RL (selector v1),bertscore_f1,-0.0003,-0.001,0.0004,no clear difference
+CNN/DailyMail,SAGE-MDS RL (selector v1),reward,0.0016,0.0,0.0032,higher
+CNN/DailyMail,BART,rouge1_f1,-0.0538,-0.0557,-0.0519,lower
+CNN/DailyMail,BART,rouge2_f1,-0.0382,-0.0401,-0.0364,lower
+CNN/DailyMail,BART,rougeL_f1,-0.0405,-0.0422,-0.0387,lower
+CNN/DailyMail,BART,bertscore_f1,-0.0169,-0.0176,-0.0163,lower
+CNN/DailyMail,BART,reward,-0.0427,-0.0443,-0.0411,lower
+CNN/DailyMail,LED,rouge1_f1,0.0277,0.0258,0.0296,higher
+CNN/DailyMail,LED,rouge2_f1,0.0168,0.0151,0.0185,higher
+CNN/DailyMail,LED,rougeL_f1,0.0398,0.0382,0.0414,higher
+CNN/DailyMail,LED,bertscore_f1,0.0101,0.0094,0.0108,higher
+CNN/DailyMail,LED,reward,0.0285,0.027,0.0301,higher
+CNN/DailyMail,T5,rouge1_f1,0.0009,-0.0013,0.0029,no clear difference
+CNN/DailyMail,T5,rouge2_f1,-0.0033,-0.0051,-0.0016,lower
+CNN/DailyMail,T5,rougeL_f1,-0.0089,-0.0108,-0.0072,lower
+CNN/DailyMail,T5,bertscore_f1,-0.0003,-0.001,0.0004,no clear difference
+CNN/DailyMail,T5,reward,0.0016,0.0,0.0032,higher
+CNN/DailyMail,PEGASUS,rouge1_f1,0.0583,0.0564,0.0601,higher
+CNN/DailyMail,PEGASUS,rouge2_f1,0.062,0.0601,0.0641,higher
+CNN/DailyMail,PEGASUS,rougeL_f1,0.0724,0.0705,0.0743,higher
+CNN/DailyMail,PEGASUS,bertscore_f1,0.0229,0.0223,0.0236,higher
+CNN/DailyMail,PEGASUS,reward,0.0266,0.025,0.0283,higher
+CNN/DailyMail,PRIMERA,rouge1_f1,0.0439,0.0421,0.0457,higher
+CNN/DailyMail,PRIMERA,rouge2_f1,0.0501,0.0483,0.0519,higher
+CNN/DailyMail,PRIMERA,rougeL_f1,0.0612,0.0595,0.0631,higher
+CNN/DailyMail,PRIMERA,bertscore_f1,0.0172,0.0165,0.0178,higher
+CNN/DailyMail,PRIMERA,reward,0.0175,0.016,0.0191,higher
+CNN/DailyMail,BigBird-Pegasus,rouge1_f1,0.2509,0.2486,0.2531,higher
+CNN/DailyMail,BigBird-Pegasus,rouge2_f1,0.1586,0.1565,0.1608,higher
+CNN/DailyMail,BigBird-Pegasus,rougeL_f1,0.1649,0.1629,0.167,higher
+CNN/DailyMail,BigBird-Pegasus,bertscore_f1,0.1421,0.141,0.1431,higher
+CNN/DailyMail,BigBird-Pegasus,reward,0.1665,0.1646,0.1683,higher
+IndoSum,SAGE-MDS RL (selector v1),rouge1_f1,-0.0391,-0.0421,-0.036,lower
+IndoSum,SAGE-MDS RL (selector v1),rouge2_f1,-0.0621,-0.0649,-0.0592,lower
+IndoSum,SAGE-MDS RL (selector v1),rougeL_f1,-0.0406,-0.0435,-0.0376,lower
+IndoSum,SAGE-MDS RL (selector v1),bertscore_f1,-0.0063,-0.0078,-0.0048,lower
+IndoSum,SAGE-MDS RL (selector v1),reward,-0.0265,-0.029,-0.0239,lower
+IndoSum,BART,rouge1_f1,-0.1691,-0.1723,-0.1661,lower
+IndoSum,BART,rouge2_f1,-0.1919,-0.195,-0.1886,lower
+IndoSum,BART,rougeL_f1,-0.1581,-0.1612,-0.155,lower
+IndoSum,BART,bertscore_f1,-0.0794,-0.0806,-0.078,lower
+IndoSum,BART,reward,-0.1275,-0.1301,-0.1247,lower
+IndoSum,LED,rouge1_f1,-0.2629,-0.2664,-0.2591,lower
+IndoSum,LED,rouge2_f1,-0.3013,-0.305,-0.2973,lower
+IndoSum,LED,rougeL_f1,-0.254,-0.2576,-0.2502,lower
+IndoSum,LED,bertscore_f1,-0.0934,-0.0948,-0.0919,lower
+IndoSum,LED,reward,-0.21,-0.2131,-0.2066,lower
+IndoSum,T5,rouge1_f1,-0.0391,-0.0421,-0.036,lower
+IndoSum,T5,rouge2_f1,-0.0621,-0.0649,-0.0592,lower
+IndoSum,T5,rougeL_f1,-0.0406,-0.0435,-0.0376,lower
+IndoSum,T5,bertscore_f1,-0.0063,-0.0078,-0.0048,lower
+IndoSum,T5,reward,-0.0265,-0.029,-0.0239,lower
+IndoSum,PEGASUS,rouge1_f1,0.2892,0.2863,0.2919,higher
+IndoSum,PEGASUS,rouge2_f1,0.2108,0.2079,0.2135,higher
+IndoSum,PEGASUS,rougeL_f1,0.2731,0.2701,0.2757,higher
+IndoSum,PEGASUS,bertscore_f1,0.0965,0.0953,0.0978,higher
+IndoSum,PEGASUS,reward,0.2223,0.2198,0.2245,higher
+IndoSum,PRIMERA,rouge1_f1,0.2826,0.2797,0.2853,higher
+IndoSum,PRIMERA,rouge2_f1,0.207,0.2041,0.2096,higher
+IndoSum,PRIMERA,rougeL_f1,0.2682,0.2653,0.2709,higher
+IndoSum,PRIMERA,bertscore_f1,0.0883,0.0871,0.0895,higher
+IndoSum,PRIMERA,reward,0.2163,0.2139,0.2185,higher
+IndoSum,BigBird-Pegasus,rouge1_f1,0.3273,0.3244,0.3301,higher
+IndoSum,BigBird-Pegasus,rouge2_f1,0.2209,0.218,0.2235,higher
+IndoSum,BigBird-Pegasus,rougeL_f1,0.3046,0.3016,0.3073,higher
+IndoSum,BigBird-Pegasus,bertscore_f1,0.1678,0.1664,0.169,higher
+IndoSum,BigBird-Pegasus,reward,0.2598,0.2573,0.2621,higher

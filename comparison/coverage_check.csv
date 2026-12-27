@@ -1,0 +1,25 @@
+dataset,model,test_set_size,scored_examples,ids_match_test_set,summaries_saved,empty_summaries
+NewsSumm,PEGASUS,2294,2294,True,2294,0
+NewsSumm,BART,2294,2294,True,2294,0
+NewsSumm,T5,2294,2294,True,2294,4
+NewsSumm,PRIMERA,2294,2294,True,2294,0
+NewsSumm,LED,2294,2294,True,2294,0
+NewsSumm,BigBird-Pegasus,2294,2294,True,2294,0
+NewsSumm,CoheraText,2294,2294,True,2294,1
+NewsSumm,SAGE-MDS RL (selector v1),2294,2294,True,2294,6
+CNN/DailyMail,PEGASUS,11490,11490,True,11490,0
+CNN/DailyMail,BART,11490,11490,True,11490,0
+CNN/DailyMail,T5,11490,11490,True,11490,0
+CNN/DailyMail,PRIMERA,11490,11490,True,11490,0
+CNN/DailyMail,LED,11490,11490,True,11490,0
+CNN/DailyMail,BigBird-Pegasus,11490,11490,True,11490,0
+CNN/DailyMail,CoheraText,11490,11490,True,11490,0
+CNN/DailyMail,SAGE-MDS RL (selector v1),11490,11490,True,same as T5,same as T5
+IndoSum,PEGASUS,18774,18774,True,18774,0
+IndoSum,BART,18774,18774,True,18774,0
+IndoSum,T5,18774,18774,True,18774,33
+IndoSum,PRIMERA,18774,18774,True,18774,0
+IndoSum,LED,18774,18774,True,18774,0
+IndoSum,BigBird-Pegasus,18774,18774,True,18774,0
+IndoSum,CoheraText,18774,18774,True,18774,1
+IndoSum,SAGE-MDS RL (selector v1),18774,18774,True,same as T5,same as T5
