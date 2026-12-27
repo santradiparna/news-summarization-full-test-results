@@ -1,0 +1,9 @@
+{
+  "train_clusters": 18348,
+  "updates": 18348,
+  "seed": 42,
+  "learning_rate": 0.01,
+  "reward": "best ROUGE-L F1 of selected text against human summaries",
+  "mean_reward_first_1000": 0.3618847961589767,
+  "mean_reward_last_1000": 0.33877512625150763
+}
