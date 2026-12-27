@@ -1,0 +1,19 @@
+metric,mean
+examples,2294
+rouge1_precision,0.572846
+rouge1_recall,0.489717
+rouge1_f1,0.506948
+rouge2_precision,0.336481
+rouge2_recall,0.293511
+rouge2_f1,0.296402
+rougeL_precision,0.432698
+rougeL_recall,0.379575
+rougeL_f1,0.384255
+bertscore_precision,not saved
+bertscore_recall,not saved
+bertscore_f1,0.851852
+coverage,0.328455
+copy_rate,0.807052
+repetition,0.012867
+words,76.056234
+reward,0.427056
