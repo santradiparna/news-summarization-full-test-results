@@ -1,0 +1,19 @@
+metric,mean
+examples,108633
+rouge1_precision,not on file
+rouge1_recall,not on file
+rouge1_f1,0.258
+rouge2_precision,not on file
+rouge2_recall,not on file
+rouge2_f1,0.1095
+rougeL_precision,not on file
+rougeL_recall,not on file
+rougeL_f1,0.1943
+bertscore_precision,not on file
+bertscore_recall,not on file
+bertscore_f1,0.7671
+coverage,not on file
+copy_rate,not on file
+repetition,not on file
+words,not on file
+reward,not on file
